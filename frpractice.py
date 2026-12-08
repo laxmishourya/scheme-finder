@@ -1,3 +1,4 @@
+# To test this file, move this file out of the experiments folder then run or there will be and error as there is no pdfs folder in experiments folder
 import json
 import re
 from collections import Counter
