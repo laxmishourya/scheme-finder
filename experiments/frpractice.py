@@ -16,5 +16,3 @@ for json_file in sorted(Path("extracted_data").glob("*.json")):
     print(type(pages))
     print(type(pages[0]))
     print(pages[0].keys())
-
-
