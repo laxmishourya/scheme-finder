@@ -1,6 +1,14 @@
+# Python environment and cache
 venv/
 __pycache__/
 *.pyc
+
+# Secrets (API key goes here later)
 .env
+
+# Generated data: rebuilt by the scripts from the PDFs
 extracted-data/
+cleaned-data/
+chunks.json
+chunks_*.json
 chroma_db/
