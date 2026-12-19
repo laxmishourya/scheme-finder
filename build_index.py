@@ -10,7 +10,7 @@ CLEAN_DIR = Path("cleaned-data")
 DB_DIR = "chroma_db"
 COLLECTION = "schemes"
 MODEL_NAME = "all-MiniLM-L6-v2"
-MAX_CHARS = 800
+MAX_CHARS = 1200
 
 # pages with no useful content (cover, document control, table of contents)
 SKIP_PAGES = {("NSP_SOP.pdf", 1), ("NSP_SOP.pdf", 2), ("NSP_SOP.pdf", 3)}
@@ -106,7 +106,9 @@ try:
     client.delete_collection(COLLECTION)
 except Exception:
     pass
-collection = client.create_collection(COLLECTION, metadata={"hnsw:space": "cosine"})
+collection = client.create_collection(
+    COLLECTION, metadata={"hnsw:space": "cosine", "max_chars": MAX_CHARS}
+)
 collection.add(
     ids=ids,
     documents=texts,

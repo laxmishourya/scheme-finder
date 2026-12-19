@@ -1,0 +1,13 @@
+[
+  {"q": "What is the family income limit for the PM-USP CSSS scholarship?", "doc": "CSSS_GUIDELINES.pdf", "pages": [2], "contains": "4.5"},
+  {"q": "How much is the scholarship per year at graduation level?", "doc": "CSSS_GUIDELINES.pdf", "pages": [3], "contains": "12,000"},
+  {"q": "Can students in distance mode get this scholarship?", "doc": "CSSS_GUIDELINES.pdf", "pages": [2], "contains": "distance"},
+  {"q": "What attendance is needed to renew the scholarship?", "doc": "CSSS_GUIDELINES.pdf", "pages": [2], "contains": "75%"},
+  {"q": "How many fresh scholarships are given each year?", "doc": "CSSS_GUIDELINES.pdf", "pages": [1], "contains": "82,000"},
+  {"q": "Where can I complain about a problem with the scheme?", "doc": "CSSS_GUIDELINES.pdf", "pages": [4], "contains": "grievance"},
+  {"q": "Can I apply for more than one scholarship on NSP?", "doc": "NSP_FAQs.pdf", "pages": [2], "contains": "merit-based"},
+  {"q": "How do I withdraw my application?", "doc": "NSP_FAQs.pdf", "pages": [2], "contains": "withdraw"},
+  {"q": "How can I check which schemes I am eligible for?", "doc": "NSP_FAQs.pdf", "pages": [9, 10, 11], "contains": "eligibility"},
+  {"q": "Can a renewal student apply for a different scheme?", "doc": "NSP_SOP.pdf", "pages": [7, 8], "contains": "renewal"},
+  {"q": "Who does the first level verification of applications?", "doc": "NSP_SOP.pdf", "pages": [9, 11], "contains": "institute nodal"}
+]
