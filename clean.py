@@ -28,6 +28,10 @@ def find_repeated_lines(pages):
         counts.update(edges)
     return {line for line, n in counts.items() if n / len(pages) > REPEAT_THRESHOLD}
 
+NUMBERED_HEADING = re.compile(r"^\d+(\.\d+)*\.?\s+\S")
+
+def looks_like_heading(line):
+    return len(line) < SHORT_LINE and bool(NUMBERED_HEADING.match(line) or line.isupper())
 
 def join_broken_lines(lines):
     out = []
@@ -38,7 +42,7 @@ def join_broken_lines(lines):
         elif out and out[-1] and MARKER_ONLY.match(out[-1]):
             out[-1] += " " + s
         elif (out and out[-1]
-              and len(out[-1]) >= SHORT_LINE
+              and not looks_like_heading(out[-1])
               and not out[-1].endswith(SENTENCE_END)
               and not LIST_START.match(s)):
             out[-1] += " " + s
